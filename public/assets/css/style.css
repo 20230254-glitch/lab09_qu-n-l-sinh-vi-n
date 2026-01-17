@@ -1,0 +1,161 @@
+/* ===== RESET & BASE ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    background-color: #f3f6f9;
+    color: #333;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== TITLE ===== */
+h2 {
+    margin-bottom: 20px;
+    color: #1f2937;
+    border-left: 5px solid #2563eb;
+    padding-left: 12px;
+}
+
+/* ===== FORM ===== */
+form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px 20px;
+    margin-bottom: 25px;
+}
+
+form div {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #374151;
+}
+
+input {
+    padding: 9px 12px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    font-size: 14px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+/* ===== BUTTON ===== */
+button {
+    grid-column: span 2;
+    padding: 10px;
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+button:hover {
+    background-color: #1e40af;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* ===== TABLE ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+}
+
+thead {
+    background-color: #2563eb;
+    color: #ffffff;
+}
+
+thead th {
+    padding: 12px;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+tbody td {
+    padding: 10px;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 14px;
+    text-align: center;
+}
+
+tbody tr:hover {
+    background-color: #f1f5f9;
+}
+
+/* ===== ACTION BUTTONS ===== */
+tbody button {
+    padding: 6px 10px;
+    font-size: 13px;
+    border-radius: 5px;
+    margin: 0 2px;
+}
+
+tbody button:first-child {
+    background-color: #10b981; /* Sửa */
+}
+
+tbody button:first-child:hover {
+    background-color: #059669;
+}
+
+tbody button:last-child {
+    background-color: #ef4444; /* Xóa */
+}
+
+tbody button:last-child:hover {
+    background-color: #dc2626;
+}
+
+/* ===== EMPTY DATA ===== */
+tbody td[colspan] {
+    padding: 20px;
+    font-style: italic;
+    color: #6b7280;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    form {
+        grid-template-columns: 1fr;
+    }
+
+    button {
+        grid-column: span 1;
+    }
+}
+.error {
+    color: #dc2626;
+    font-size: 13px;
+    margin-top: 3px;
+    display: block;
+}
